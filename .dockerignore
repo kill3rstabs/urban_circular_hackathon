@@ -1,0 +1,53 @@
+# Git
+.git
+.gitignore
+
+# Python virtual environments
+**/__pycache__
+**/*.pyc
+**/*.pyo
+*.egg-info
+.venv
+venv
+backend/.venv
+
+# Node
+frontend/node_modules
+frontend/.next
+frontend/out
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Environment files (will be passed at runtime)
+.env
+.env.local
+.env.*.local
+
+# Database files
+*.db
+instance/
+
+# User uploads (should use volumes in production)
+uploads/
+backend/uploads/
+
+# Docker files
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Documentation
+*.md
+LICENSE
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
